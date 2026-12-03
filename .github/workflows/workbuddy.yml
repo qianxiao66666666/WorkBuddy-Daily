@@ -117,3 +117,4 @@ jobs:
             git commit -m "chore: 更新运行状态 [skip ci]"
             git push
           fi   
+# Re-activate schedule after fork sync (2026-12-03)
